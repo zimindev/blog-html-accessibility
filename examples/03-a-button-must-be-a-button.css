@@ -1,0 +1,9 @@
+.fake {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #da3633;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+:focus-visible { outline: 3px solid #ffcf5c; outline-offset: 3px; }

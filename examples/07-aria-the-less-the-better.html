@@ -1,0 +1,11 @@
+<!-- bad: the role is there, but the keyboard does not work -->
+<div role="button">Send</div>
+
+<!-- good -->
+<button type="button">Send</button>
+
+<!-- ARIA is really useful for a state -->
+<button type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+<!-- and for messages that appear without a page reload -->
+<p role="status">The product is in the cart</p>
